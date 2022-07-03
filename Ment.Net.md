@@ -43,7 +43,7 @@ This function wont break anything and when in doubt, just call it.
 `net.layers.push(FC())`  
 `net.connectLayers()`  
 
-# #In and out data arrays
+## In and out data arrays
 The net object has in and out data properties which are just references to the first and last layers in and out arrays.  
 This Ironically makes any network have the functionality of a layer which means you can do things like this:  
 `new Ment.Net([`  
