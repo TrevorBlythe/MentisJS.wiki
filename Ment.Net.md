@@ -36,14 +36,14 @@ This function returns a **Copy** of the last layers output so its okay to make c
 The layers are stored in a property called 'layers' You access them like so.  
 `net.layers; // [FC(),Sig(),FC()]`  
 
-# Editing the layers
+## Editing the layers
 You are free to add or remove layers as you see fit. BUT (big butt!) you must **ALWAYS**  
 call the "connectLayers" function after editing the layers to connect them again.  
 This function wont break anything and when in doubt, just call it.  
 `net.layers.push(FC())`  
 `net.connectLayers()`  
 
-# In and out data arrays
+# #In and out data arrays
 The net object has in and out data properties which are just references to the first and last layers in and out arrays.  
 This Ironically makes any network have the functionality of a layer which means you can do things like this:  
 `new Ment.Net([`  
@@ -53,20 +53,20 @@ To access these arrays do this.
 `net.inData`  
 `net.outData`  
 
-# enableGPU
+## enableGPU
 This is a helper function that enables gpu in all compatible layers. This doesnt work yet as no layers are compatible right now. (working on it!)  
 `net.enableGPU()`
 
-# mutate(rate, intensity)
-This function randomly changes trainable parameters in every layer. This can be useful in implementing "genetic algorithms"
-`net.mutate(mutation rate, intensity)`  
-For clarification the intensity is how much a parameter COULD change.
+## mutate(rate, intensity)
+This function randomly changes trainable parameters in every layer. This can be useful in implementing "genetic algorithms"  
+`net.mutate(mutation rate, intensity)`    
+For clarification the intensity is how much a parameter COULD change.  
 
-# disableGPU()
+## disableGPU()
 `net.disableGPU()`  
 does nothing right now
 
-# save / load
+## save / load
 You can save models for later use with the save function  
 `net.save(); //returns json string of model`  
 `net.save(true, 'model.json');// returns json AND attempts to save file to your device.`  
