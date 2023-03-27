@@ -1,4 +1,4 @@
-<h1> Implementing the genetic algorithm.</h1>
+<h2> Implementing the genetic algorithm.</h2>
 There are built in functions and classes that can make it easier to do this. 
 <br><br><br>
 
