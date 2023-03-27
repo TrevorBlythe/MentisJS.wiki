@@ -35,3 +35,21 @@ The score values all get automatically set to zero.
 <br><br><br>
 4. Repeat
 You will probably have to do this hundreds of times with a loop before any good results come in. 
+
+<br><br><br>
+
+<h2> Acessing the networks </h2>
+The networks in a population are stored in a feild called "networks." This feild is an array of networks. After calling "cullAndBreed" The best networks are sorted near the beginning of the array.
+
+<h2> Saving progress </h2>
+This uses the same method as normal networks.\
+
+```javascript
+pop.networks[0].save(); //returns a string of the network.
+```
+
+<h2> Loading in a network to a population </h2>
+
+```javascript
+pop.networks[0].load(networkString);
+```
