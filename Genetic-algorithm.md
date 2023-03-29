@@ -33,7 +33,7 @@ The score values all get automatically set to zero.
 
 
 <br><br><br>
-4. Repeat
+4. Repeat steps 2 and 3
 You will probably have to do this hundreds of times with a loop before any good results come in. 
 
 <br><br><br>
